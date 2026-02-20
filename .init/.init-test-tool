@@ -1,0 +1,4 @@
+{
+    "command": "npm run build",
+    "working_directory": "/home/kavia/workspace/code-generation/gourmet-delivery-platform-225409-225426/restaurant_partner_portal"
+}
